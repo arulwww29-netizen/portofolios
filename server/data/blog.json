@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "slug": "building-scalable-react-apps",
+    "title": "Building Scalable React Applications in 2025",
+    "excerpt": "Learn the architectural patterns and best practices for building React applications that scale gracefully with your team and user base.",
+    "content": "## Introduction\n\nBuilding scalable React applications requires careful planning and the right architectural decisions from the start. In this article, I'll share patterns I've learned from building production applications.\n\n## Component Architecture\n\nThe key to scalable React apps is a well-thought-out component architecture. I recommend organizing components into three layers:\n\n1. **UI Components** - Pure presentational components\n2. **Feature Components** - Business logic containers\n3. **Page Components** - Route-level compositions\n\n## State Management\n\nFor state management, consider your app's complexity:\n- **Local state** for component-specific data\n- **Context API** for shared UI state (theme, auth)\n- **Server state libraries** (TanStack Query) for API data\n\n## Performance Optimization\n\nKey strategies include:\n- Code splitting with `React.lazy()`\n- Memoization with `useMemo` and `useCallback`\n- Virtual scrolling for large lists\n- Image optimization and lazy loading\n\n## Conclusion\n\nScalability isn't just about handling more users—it's about maintaining developer productivity as the codebase grows. Choose patterns that make your code easier to understand and modify.",
+    "date": "2025-06-15",
+    "readTime": "8 min read",
+    "tags": ["React", "Architecture", "Performance"],
+    "image": "/blog/react-scalable.jpg"
+  },
+  {
+    "id": 2,
+    "slug": "mastering-framer-motion",
+    "title": "Mastering Framer Motion: From Basics to Advanced Animations",
+    "excerpt": "A comprehensive guide to creating stunning web animations with Framer Motion, covering everything from simple transitions to complex orchestrated sequences.",
+    "content": "## Why Framer Motion?\n\nFramer Motion has become the go-to animation library for React developers. Its declarative API makes complex animations accessible while maintaining excellent performance.\n\n## Getting Started\n\nThe basic building block is the `motion` component:\n\n```jsx\n<motion.div\n  initial={{ opacity: 0, y: 20 }}\n  animate={{ opacity: 1, y: 0 }}\n  transition={{ duration: 0.6 }}\n>\n  Hello World\n</motion.div>\n```\n\n## Advanced Techniques\n\n### Scroll-Triggered Animations\nUsing `useInView` and `whileInView` for scroll-based reveals.\n\n### Layout Animations\nThe `layout` prop enables smooth layout transitions.\n\n### Gesture Animations\n`whileHover`, `whileTap`, and `whileDrag` for interactive elements.\n\n### Exit Animations\n`AnimatePresence` enables smooth unmount animations.\n\n## Performance Tips\n\n- Use `transform` properties (x, y, scale, rotate) over layout properties\n- Leverage `willChange` for complex animations\n- Use `useMotionValue` for animations that don't trigger re-renders\n\n## Conclusion\n\nFramer Motion strikes the perfect balance between power and simplicity. Start with basic animations and gradually explore advanced features as needed.",
+    "date": "2025-05-20",
+    "readTime": "12 min read",
+    "tags": ["Framer Motion", "Animation", "React"],
+    "image": "/blog/framer-motion.jpg"
+  },
+  {
+    "id": 3,
+    "slug": "fullstack-developer-roadmap-2025",
+    "title": "The Fullstack Developer Roadmap for 2025",
+    "excerpt": "Navigate the ever-evolving landscape of web development with this comprehensive roadmap covering essential technologies, tools, and skills.",
+    "content": "## The Modern Fullstack Landscape\n\nThe web development ecosystem continues to evolve rapidly. Here's my recommended path for becoming a proficient fullstack developer in 2025.\n\n## Frontend Essentials\n\n### Core Technologies\n- **HTML5 & CSS3** - Semantic markup, Flexbox, Grid\n- **JavaScript/TypeScript** - ES2024+ features\n- **React or Vue** - Component-based architecture\n\n### Modern CSS\n- CSS Custom Properties (Variables)\n- Container Queries\n- View Transitions API\n- CSS Nesting\n\n## Backend Essentials\n\n### Server-Side\n- **Node.js** with Express or Fastify\n- **Python** with FastAPI or Django\n- **Go** for performance-critical services\n\n### Databases\n- PostgreSQL for relational data\n- MongoDB for document storage\n- Redis for caching\n\n## DevOps & Deployment\n\n- Docker containerization\n- CI/CD pipelines\n- Cloud platforms (AWS, GCP, Vercel)\n- Monitoring and logging\n\n## Soft Skills\n\nDon't underestimate:\n- Communication and documentation\n- Problem decomposition\n- Code review practices\n- Continuous learning mindset\n\n## Conclusion\n\nFocus on fundamentals, build projects, and stay curious. The best developers aren't those who know every tool—they're the ones who can learn and adapt quickly.",
+    "date": "2025-04-10",
+    "readTime": "10 min read",
+    "tags": ["Career", "Web Development", "Guide"],
+    "image": "/blog/roadmap.jpg"
+  },
+  {
+    "id": 4,
+    "slug": "css-animations-performance",
+    "title": "CSS Animations That Don't Kill Performance",
+    "excerpt": "Deep dive into creating butter-smooth CSS animations by understanding the browser rendering pipeline and optimization techniques.",
+    "content": "## The Rendering Pipeline\n\nUnderstanding how browsers render content is crucial for creating performant animations.\n\n### The Three Pillars\n1. **Layout** - Calculating element sizes and positions\n2. **Paint** - Drawing pixels to layers\n3. **Composite** - Combining layers together\n\n## The Golden Rule\n\nOnly animate properties that trigger **compositing only**:\n- `transform` (translate, scale, rotate)\n- `opacity`\n- `filter`\n\n## Techniques\n\n### Use `will-change` Wisely\n```css\n.animated-element {\n  will-change: transform;\n}\n```\n\n### Prefer `transform` Over Position Properties\n```css\n/* Bad - triggers layout */\n.element { left: 100px; }\n\n/* Good - compositor only */\n.element { transform: translateX(100px); }\n```\n\n### Use `contain` for Isolation\n```css\n.card {\n  contain: layout style paint;\n}\n```\n\n## Measuring Performance\n\nUse Chrome DevTools Performance panel to identify:\n- Long frames (> 16.67ms)\n- Layout thrashing\n- Excessive paint areas\n\n## Conclusion\n\nSmooth animations are achievable by working with the browser, not against it. Stick to compositor-friendly properties and measure your results.",
+    "date": "2025-03-05",
+    "readTime": "7 min read",
+    "tags": ["CSS", "Performance", "Animation"],
+    "image": "/blog/css-perf.jpg"
+  }
+]

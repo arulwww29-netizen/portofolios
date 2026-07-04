@@ -1,0 +1,55 @@
+.custom-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1.5px solid var(--color-accent);
+  pointer-events: none;
+  z-index: var(--z-cursor);
+  transform: translate(-50%, -50%);
+  transition: width 0.3s var(--ease-out-expo),
+              height 0.3s var(--ease-out-expo),
+              background-color 0.3s var(--ease-out-expo),
+              border-color 0.3s var(--ease-out-expo);
+  mix-blend-mode: difference;
+}
+
+.custom-cursor.is-hovering {
+  width: 60px;
+  height: 60px;
+  background-color: rgba(200, 255, 0, 0.1);
+  border-color: var(--color-accent);
+}
+
+.custom-cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--color-accent);
+  pointer-events: none;
+  z-index: var(--z-cursor);
+  transform: translate(-50%, -50%);
+}
+
+/* Hide default cursor */
+@media (hover: hover) {
+  * {
+    cursor: none !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .custom-cursor,
+  .custom-cursor-dot {
+    display: none !important;
+  }
+
+  * {
+    cursor: auto !important;
+  }
+}
